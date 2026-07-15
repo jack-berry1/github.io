@@ -1,0 +1,21 @@
+#menu_bar {
+list-style-type: none; /* Removes the bullets */
+margin: 0;
+padding: 10px;
+text-align: center; /*center content*/
+}
+
+#menu_bar li {
+display: inline; /* Display list items in a horizontal line */
+}
+
+#menu_bar li a {
+text-decoration: none; /* Remove underline from links */
+padding: 20px 30px; /* Add some padding */
+color: black; /* Black text color */
+background-color: #eee; /* Grey background color */
+}
+
+#menu_bar li a:hover {
+background-color: #ccc; /* Dark grey background on mouse-over */
+}
